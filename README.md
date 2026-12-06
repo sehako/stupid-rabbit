@@ -15,7 +15,7 @@ AI 에이전트로 코딩할 때 프로젝트 지침, 스킬, 도구 권한을 �
 1. 새 프로젝트용 디렉터리에 저장소를 복제합니다.
 
    ```sh
-   git clone https://github.com/sehako/agent-project-scaffold.git my-project
+   git clone https://github.com/sehako/stupid-rabbit.git my-project
    cd my-project
    ```
 
@@ -48,14 +48,14 @@ AI 에이전트로 코딩할 때 프로젝트 지침, 스킬, 도구 권한을 �
 Claude Code:
 
 ```sh
-/plugin marketplace add sehako/agent-project-scaffold
+/plugin marketplace add sehako/stupid-rabbit
 /plugin install stupid-rabbit@stupid-rabbit-market
 ```
 
 Codex:
 
 ```sh
-codex plugin marketplace add sehako/agent-project-scaffold
+codex plugin marketplace add sehako/stupid-rabbit
 ```
 
 이후 `/plugin`(Claude Code) 또는 `/plugins`(Codex)에서 `stupid-rabbit`을 설치합니다. 설치한 스킬은 Claude Code와 Codex 모두 `stupid-rabbit:butler`처럼 플러그인 이름을 붙여 호출합니다. Claude Code에서는 `/stupid-rabbit:butler`입니다.
