@@ -15,7 +15,7 @@ These READMEs explain the scaffold itself. After setup, delete them or replace t
 1. Clone this repository into a directory for your new project:
 
    ```sh
-   git clone https://github.com/sehako/agent-project-scaffold.git my-project
+   git clone https://github.com/sehako/stupid-rabbit.git my-project
    cd my-project
    ```
 
@@ -48,14 +48,14 @@ The twelve workflow skills and the Graphify setup skill are distributed as the `
 Claude Code:
 
 ```sh
-/plugin marketplace add sehako/agent-project-scaffold
+/plugin marketplace add sehako/stupid-rabbit
 /plugin install stupid-rabbit@stupid-rabbit-market
 ```
 
 Codex:
 
 ```sh
-codex plugin marketplace add sehako/agent-project-scaffold
+codex plugin marketplace add sehako/stupid-rabbit
 ```
 
 Then install `stupid-rabbit` from `/plugin` (Claude Code) or `/plugins` (Codex). In both Claude Code and Codex, installed skills carry the plugin name prefix, such as `stupid-rabbit:butler`; in Claude Code you invoke it as `/stupid-rabbit:butler`.
